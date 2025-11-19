@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coach Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Coach Dashboard</h1>
+
+    <h2>Mark Attendance</h2>
+    <table id="studentsTable" border="1">
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Attendance</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <button onclick="saveAllAttendance()">Save All Attendance</button>
+
+    <h2>Post Announcement</h2>
+    <input type="text" id="announcementText" placeholder="Write announcement for all students">
+    <button onclick="postAnnouncement()">Post Announcement</button>
+
+    <div id="coachCard" class="card"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

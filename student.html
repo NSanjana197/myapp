@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>Student Dashboard</h1>
+
+    <label>Name:</label>
+    <input type="text" id="name" readonly>
+
+    <label>Course:</label>
+    <input type="text" id="course" value="Badminton Sport" readonly>
+
+    <label>Classes Left:</label>
+    <input type="number" id="classesLeft" value="0" readonly>
+
+    <h2>Attendance History</h2>
+    <table id="attendanceTable" border="1">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Attendance</th>
+                <th>Update / Announcement</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>Attendance Chart</h2>
+    <canvas id="attendanceChart" width="400" height="200"></canvas>
+
+    <h2>Announcements</h2>
+    <button onclick="showAnnouncements()">View Announcements</button>
+    <div id="updatesCard" class="card"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

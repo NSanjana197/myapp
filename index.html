@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Login</h2>
+
+    <label>Username:</label>
+    <input type="text" id="username">
+
+    <label>Password:</label>
+    <input type="password" id="password">
+    <input type="checkbox" onclick="togglePassword('password')"> Show Password
+
+    <label>Role:</label>
+    <select id="role">
+        <option value="">--Select--</option>
+        <option value="student">Student</option>
+        <option value="coach">Coach</option>
+    </select>
+
+    <button onclick="login()">Login</button>
+    <p id="loginResult"></p>
+
+    <p><a href="signup.html">Signup</a> | <a href="forgot.html">Forgot Password?</a></p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
